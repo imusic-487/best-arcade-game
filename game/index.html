@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOID HARVEST — Neon Arcade</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='16,2 28,28 16,22 4,28' fill='%231de9ff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="hud">
+    <div class="hud-side" id="wave-box">
+      <span class="hud-label">WAVE</span>
+      <span class="hud-value" id="wave">1</span>
+    </div>
+    <div class="hud-center">
+      <span class="hud-label">SCORE</span>
+      <span class="hud-value big" id="score">0</span>
+      <span class="hud-combo" id="combo">COMBO ×1</span>
+    </div>
+    <div class="hud-side right" id="lives-box">
+      <span class="hud-label">SHIPS</span>
+      <span class="hud-value" id="lives">♥ ♥ ♥</span>
+      <span class="hud-sub" id="shield-note"></span>
+    </div>
+  </header>
+  <div id="arena">
+    <canvas id="game" width="960" height="600"></canvas>
+    <div id="overlay" class="overlay"></div>
+    <div id="toast" class="toast"></div>
+  </div>
+  <footer id="help">
+    <span><b>WASD / ←↑→↓</b> fly</span>
+    <span><b>SPACE</b> fire</span>
+    <span><b>MOUSE</b> steer + click fire</span>
+    <span><b>P</b> pause</span>
+    <span><b>M</b> sound</span>
+    <span><b>ENTER</b> start / restart</span>
+  </footer>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
